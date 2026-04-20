@@ -1,0 +1,10 @@
+{
+    "id": "obsidian-draw-overlay",
+    "name": "Draw Overlay",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Sketch and annotate directly on any note with a transparent canvas overlay.",
+    "author": "Your Name",
+    "authorUrl": "https://github.com/your-username",
+    "isDesktopOnly": false
+}

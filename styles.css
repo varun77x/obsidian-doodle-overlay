@@ -1,0 +1,12 @@
+/* Draw Overlay – plugin styles */
+
+/* Highlight the ribbon icon when draw mode is active */
+.side-dock-ribbon-action.is-active[aria-label="Toggle Draw Mode"] {
+    color: var(--interactive-accent);
+    background-color: var(--background-modifier-hover);
+}
+
+/* Smooth canvas cursor transition */
+#draw-overlay-toolbar button {
+    transition: background 0.1s, color 0.1s;
+}
